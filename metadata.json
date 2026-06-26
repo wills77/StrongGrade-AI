@@ -1,0 +1,6 @@
+{
+  "name": "StrongGrade AI",
+  "description": "Plateforme SaaS EdTech premium pour la gestion d'établissements, le suivi intelligent des élèves et l'analyse de réussite assistée par IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
